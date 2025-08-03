@@ -1,0 +1,2 @@
+# BaseProjectTemplate
+Base project
